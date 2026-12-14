@@ -52,13 +52,25 @@ I help businesses build a clear brand and a consistent digital presence. At **Te
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
-## Featured Project
+## Featured Projects
 
 ### 🌐 [Creative Portfolio Website](https://github.com/saim007-ops/my-first-project)
 
 A responsive one-page portfolio built with plain HTML, CSS and JavaScript — dark mode toggle, animated counters, project filtering and a demo contact form. No frameworks, no build step.
 
-**[▶ View Live Demo](https://saim007-ops.github.io/my-first-project/)** · [View Code](https://github.com/saim007-ops/my-first-project)
+**[▶ Live Demo](https://saim007-ops.github.io/my-first-project/)** · [View Code](https://github.com/saim007-ops/my-first-project)
+
+### ✅ [Task Manager App](https://github.com/saim007-ops/task-manager-app)
+
+A clean to-do list web app — add, complete, filter and delete tasks, with everything saved in the browser via `localStorage`.
+
+**[▶ Live Demo](https://saim007-ops.github.io/task-manager-app/)** · [View Code](https://github.com/saim007-ops/task-manager-app)
+
+### 🚀 [Business Landing Page](https://github.com/saim007-ops/business-landing-page)
+
+A responsive one-page landing page template for a digital agency or small business — hero, services and call-to-action sections in a single HTML file.
+
+**[▶ Live Demo](https://saim007-ops.github.io/business-landing-page/)** · [View Code](https://github.com/saim007-ops/business-landing-page)
 
 ## Connect With Me
 
